@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Lock Indicator
+Comment=Visual indicator for Caps Lock and Num Lock status
+Exec=lock-indicator
+Icon=input-keyboard
+Terminal=false
+Categories=Utility;Accessibility;
+StartupNotify=false
+X-GNOME-Autostart-enabled=true
+Keywords=caps;num;lock;keyboard;indicator;

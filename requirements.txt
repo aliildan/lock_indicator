@@ -1,0 +1,5 @@
+# System packages (install via apt):
+#   sudo apt install python3-evdev yad xdotool
+#
+# Or install evdev via pip:
+evdev>=1.6.0
